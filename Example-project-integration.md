@@ -44,12 +44,12 @@ In the `cp` above we copy an index to every `lang` directory. This is what you'l
 import * as enUS from './en-US'
 import * as jaJP from './ja-JP'
 
-export type Translations = typeof enUS;
+export type Translations = typeof enUS
 
 export const getTranslations = (loc: 'en-US' | 'ja-JP'): Translations => {
   switch (loc) {
-    case 'en-US': return enUS;
-    case 'ja-JP': return jaJP;
+    case 'en-US': return enUS
+    case 'ja-JP': return jaJP
   }
 }
 ```
