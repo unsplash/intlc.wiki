@@ -38,7 +38,7 @@ wait
 
 ## Index
 
-In the `cp` above we copy an index to every `lang` directory. This is what you'll import from your code. This file needs to re-export from each compiled compile. It will very roughly look something like this:
+In the `cp` above we copy an index to every `lang` directory. This is what you'll import from your code. This file needs to re-export from each compiled locale. It will very roughly look something like this:
 
 ```ts
 import * as enUS from './en-US'
