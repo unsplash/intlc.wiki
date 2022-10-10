@@ -1,5 +1,3 @@
-# Supported syntax
-
 intlc supports most common [ICU syntax](https://unicode-org.github.io/icu/userguide/format_parse/messages/) with some optional extras.
 
 ## Plaintext
