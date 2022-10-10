@@ -56,7 +56,9 @@ export const getTranslations = (loc: 'en-US' | 'ja-JP'): Translations => {
 
 ### Type safety
 
-The index is where type safety can be enforced, as with the use of `Translations` on the return type above. Your master translations, for example English, can be used to ensure compatible type signatures across locales. In this way type safety across locales isn't a concern of intlc and is instead offloaded to tsc.
+The index is where type safety can be enforced, as with the use of `Translations` on the return type above. Your master translations, for example English, can be used to ensure compatible type signatures across locales.
+
+In this way type safety across locales isn't a concern of intlc and is instead offloaded to tsc. TypeScript's subtyping makes this particularly straightforward, as messages needn't necessarily use the same interpolations across locales, they need merely be compatible i.e. `{ name: string }` and `{ age: number }` are compatible insofar as they can be intersected, but `{ name: string }` and `{ name: number }` are not because you can't provide a `string & number`.
 
 ### Code splitting
 
