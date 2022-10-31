@@ -1,17 +1,29 @@
 # Lint rules reference
 
-duplicate-plural: _TODO document_
+### duplicate-plural
 
-duplicate-select: _TODO document_
+_TODO document_
 
-redundant-plural: _TODO document_
+### duplicate-select
 
-redundant-select: _TODO document_
+_TODO document_
+
+### redundant-plural
+
+_TODO document_
+
+### redundant-select
+
+_TODO document_
 
 ## Internal
 
 These lint rules are only exposed by the "internal" binary and are Unsplash-specific.
 
-invalid-non-ascii-char: _TODO document_
+### invalid-non-ascii-char
 
-too-many-interpolations: _TODO document_
+_TODO document_
+
+### too-many-interpolations
+
+_TODO document_
