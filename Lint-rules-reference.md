@@ -1,10 +1,10 @@
 # Lint rules reference
 
-### duplicate-plural
+### duplicate-plural-case
 
 _TODO document_
 
-### duplicate-select
+### duplicate-select-case
 
 _TODO document_
 
