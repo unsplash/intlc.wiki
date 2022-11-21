@@ -2,7 +2,7 @@
 
 ### duplicate-plural-case
 
-_Unreleased._
+Since 0.6.0.
 
 Duplicate cases in plurals are redundant as only one branch will be matched in the output code.
 
@@ -10,7 +10,7 @@ Instead of `{n, plural, one {x} one {y} other {z}}`, consider `{n, plural, one {
 
 ### duplicate-select-case
 
-_Unreleased._
+Since 0.6.0.
 
 Duplicate cases in selects are redundant as only one branch will be matched in the output code.
 
