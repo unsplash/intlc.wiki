@@ -34,7 +34,7 @@ Instead of `{x, select, other {{x} etc}}`, consider `{x} etc`.
 
 ## Internal
 
-These lint rules are only exposed by the "internal" binary and are Unsplash-specific.
+These lint rules are only run via the "--with-internal" flag and are Unsplash-specific.
 
 ### invalid-non-ascii-char
 
