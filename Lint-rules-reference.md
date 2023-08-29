@@ -28,7 +28,7 @@ Instead of `{n, plural, other {# etc}}`, consider `{n, number} etc`.
 
 Since 0.5.0.
 
-Selects with only wildcards are redundant. They can be replaced with plain number interpolations.
+Selects with only wildcards are redundant. They can be replaced with plain string interpolations.
 
 Instead of `{x, select, other {{x} etc}}`, consider `{x} etc`.
 
