@@ -1,0 +1,1 @@
+- [setup-intlc](https://github.com/unsplash/setup-intlc): A GitHub Action providing CLI access.
